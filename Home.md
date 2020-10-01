@@ -6,7 +6,7 @@ _Team Members: Zach Kitchen, Jongkook (Kyle) Son, Sandy Yang_
 
 Our objective is to provide users with a wealth of information that would be able to assist them in determining or refining if a certain area/community is appropriate for their new purchase. 
 
-Who are the characters/people in this story?
+### Who are the characters/people in this story?
 The characters/people affected by this story apply to young adults, middle-aged adults, seniors, and families looking to purchase a forever home.
 
 ### What happens?
