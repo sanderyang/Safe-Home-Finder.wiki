@@ -76,3 +76,4 @@ A final score will be generated in that area to determine if that area is safe.
 Users will be able to see all the houses for sale in that area, the crime rate, the schools, and our final score. This data will make it easier to determine where the user wants to purchase a home in that target area.
 
 ## References
+https://github.com/sanderyang/Safe-Home-Finder/wiki/References
