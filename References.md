@@ -1,8 +1,10 @@
 ## References
-* Zillow API: https://www.zillow.com/howto/api/APIOverview.htm
+* Realtor RapidAPI API: https://rapidapi.com/apidojo/api/realtor
 
-* Great Schools: https://www.greatschools.org/gk/licensing/
+* Great Schools API: https://www.greatschools.org/gk/licensing/
 
-* Socrata ODN: https://odn.docs.apiary.io/#reference
-* Github Resource for Google Maps (Node.js): https://github.com/googlemaps/google-maps-services-js
+* Socrata API: https://odn.docs.apiary.io/#reference
+* Google Maps Service: https://developers.google.com/maps/gmp-get-started#enable-api-sdk
+* Firebase: https://firebase.google.com/
+
 * Image Resources: https://www.amplifiedmoving.com/
