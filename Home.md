@@ -9,6 +9,18 @@ _Team Members: [Zach Kitchen](https://github.com/zjktzy), [Jongkook (Kyle) Son](
 
 [View References](https://github.com/sanderyang/Safe-Home-Finder/wiki/References)
 
+## WHAT IS SAFE HOME FINDER?
+The Safe Home Finder site provides a service for those who are looking to find a place to call home in the Kansas City Metro area.
+Our site will provide users with:
+
+* Sign up account for quick access to saved houses.
+* Details on selected houses for sale/rent.
+* Crime Statistics of the neighborhood in the selected area.
+* School information and ratings in the selected area.
+* Similar houses for sale in the selected area.
+
+
+
 ## STORY
 ### What is the main story?
 “I’m a 28 year-old male graduate student studying Computer Science at UMKC. My family and I moved from South Korea to the United States and are searching for a place to call home. We don’t know the Kansas City area very well, but we do know that we want a quiet and safe neighborhood. We want our new home to be within a reasonable price with excellent ratings of organizations/businesses. My daughter’s education and social activities must be of the best type of quality.”
