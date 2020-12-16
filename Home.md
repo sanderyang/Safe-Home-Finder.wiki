@@ -1,7 +1,13 @@
 # Safe Home Finder
-_Team Members: Zach Kitchen, Jongkook (Kyle) Son, Sandy Yang_
+_Team ID: 10_
 
-_OCEL.AI Site: http://ocel.ai/safe-home-finder/_
+_Team Members: [Zach Kitchen](https://github.com/zjktzy), [Jongkook (Kyle) Son](https://github.com/Sonjongkook), and [Sandy Yang](https://github.com/sanderyang)_
+
+[View OCEL.AI Site](http://ocel.ai/safe-home-finder/)
+
+[View Working Application Images](https://github.com/sanderyang/Safe-Home-Finder/wiki/Application-Screenshots)
+
+[View References](https://github.com/sanderyang/Safe-Home-Finder/wiki/References)
 
 ## STORY
 ### What is the main story?
@@ -51,7 +57,3 @@ Users can review the data to make a decision.
 Users can also save that house to their favorites list for accessing later.
  
 **Users will be able to see all the houses for sale/rent, the count of crime rates, the nearest schools, and similar houses.
-
-
-## References
-https://github.com/sanderyang/Safe-Home-Finder/wiki/References
