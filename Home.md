@@ -11,7 +11,7 @@ _Team Members: [Zach Kitchen](https://github.com/zjktzy), [Jongkook (Kyle) Son](
 
 [What is Safe home Finder?](https://github.com/sanderyang/Safe-Home-Finder/wiki#what-is-safe-home-finder)
 
-[Story Details](https://github.com/sanderyang/Safe-Home-Finder/wiki#story)
+[Story Details](https://github.com/sanderyang/Safe-Home-Finder/wiki#story-details)
 
 [Data Details](https://github.com/sanderyang/Safe-Home-Finder/wiki#data-details)
 
