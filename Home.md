@@ -3,12 +3,19 @@ _Team ID: 10_
 
 _Team Members: [Zach Kitchen](https://github.com/zjktzy), [Jongkook (Kyle) Son](https://github.com/Sonjongkook), and [Sandy Yang](https://github.com/sanderyang)_
 
+# Navigation
+
 [View OCEL.AI Site](http://ocel.ai/safe-home-finder/)
 
 [View Working Application Images](https://github.com/sanderyang/Safe-Home-Finder/wiki/Application-Screenshots)
 
+[What is Safe home Finder?](https://github.com/sanderyang/Safe-Home-Finder/wiki#what-is-safe-home-finder)
+[Story Details](https://github.com/sanderyang/Safe-Home-Finder/wiki#story)
+[Data Details](https://github.com/sanderyang/Safe-Home-Finder/wiki#data-details)
+
 [View References](https://github.com/sanderyang/Safe-Home-Finder/wiki/References)
 
+# Application Details
 ## WHAT IS SAFE HOME FINDER?
 The Safe Home Finder site provides a service for those who are looking to find a place to call home in the Kansas City Metro area.
 Our site will provide users with:
@@ -21,7 +28,7 @@ Our site will provide users with:
 
 
 
-## STORY
+## STORY DETAILS
 ### What is the main story?
 “I’m a 28 year-old male graduate student studying Computer Science at UMKC. My family and I moved from South Korea to the United States and are searching for a place to call home. We don’t know the Kansas City area very well, but we do know that we want a quiet and safe neighborhood. We want our new home to be within a reasonable price with excellent ratings of organizations/businesses. My daughter’s education and social activities must be of the best type of quality.”
 
