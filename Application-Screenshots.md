@@ -18,6 +18,7 @@ This is an example of clicking on one of the user's favorited homes. This will, 
 
 ### Search Page
 The Search page allows for users to search for recently added homes on the market. The inputs required are either an address line, state city and zipcode, or both (full address).
+
 ![Search Page](https://github.com/sanderyang/Safe-Home-Finder/blob/Branch2/Source/SafeHomeFinder/src/assets/SearchPage.png)
 
 ### Google Maps Results Page
