@@ -10,7 +10,9 @@ _Team Members: [Zach Kitchen](https://github.com/zjktzy), [Jongkook (Kyle) Son](
 [View Working Application Images](https://github.com/sanderyang/Safe-Home-Finder/wiki/Application-Screenshots)
 
 [What is Safe home Finder?](https://github.com/sanderyang/Safe-Home-Finder/wiki#what-is-safe-home-finder)
+
 [Story Details](https://github.com/sanderyang/Safe-Home-Finder/wiki#story)
+
 [Data Details](https://github.com/sanderyang/Safe-Home-Finder/wiki#data-details)
 
 [View References](https://github.com/sanderyang/Safe-Home-Finder/wiki/References)
